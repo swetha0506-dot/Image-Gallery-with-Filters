@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Compact Mobile Gallery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="exp7.css">
+</head>
+<body>
+
+<div class="app">
+
+    <h2>📷 My Gallery</h2>
+
+    <!-- Folder View -->
+    <div id="folderView" class="folder-view"></div>
+
+    <!-- Images View -->
+    <div id="imageView" class="image-view hidden">
+        <div class="top-bar">
+            <button onclick="goBack()">⬅</button>
+            <h3 id="folderTitle"></h3>
+        </div>
+        <div id="imagesContainer" class="images-container"></div>
+    </div>
+
+</div>
+
+<!-- Fullscreen Preview -->
+<div id="previewModal" class="preview hidden">
+    <span onclick="closePreview()">✖</span>
+    <img id="previewImage">
+    <div class="nav-buttons">
+        <button onclick="prevImage()">◀</button>
+        <button onclick="nextImage()">▶</button>
+    </div>
+</div>
+
+<script src="exp7.js"></script>
+</body>
+</html>
